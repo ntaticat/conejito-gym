@@ -1,0 +1,1 @@
+export type TimeStateType = "DESCANSANDO" | "PAUSADO" | "ACTIVO" | "INACTIVO";
