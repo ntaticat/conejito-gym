@@ -1,5 +1,9 @@
 export const formatTime = (sec: number) => {
-    const m = String(Math.floor(sec / 60)).padStart(2, "0");
-    const s = String(sec % 60).padStart(2, "0");
-    return `${m}:${s}`;
+    const isNegative = sec < 0;
+    const absSec = Math.abs(sec);
+
+    const m = String(Math.floor(absSec / 60)).padStart(2, "0");
+    const s = String(absSec % 60).padStart(2, "0");
+
+    return `${isNegative ? "-" : ""}${m}:${s}`;
 };

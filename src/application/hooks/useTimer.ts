@@ -29,7 +29,7 @@ export const useTimer = ({
                         onDescansoFinish();
                     }
 
-                    return Math.max(s - 1, 0)
+                    return s - 1;
                 }
                 if (timeState === "ACTIVO") {
                     return s + 1;
